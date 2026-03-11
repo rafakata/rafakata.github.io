@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>quelle.dev | Connect</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        @font-face {
+            font-family: 'TT Interphases Mono Local';
+            src: url('fonts/TT Interphases Pro Mono Trial Bold.ttf') format('truetype');
+            font-weight: 700;
+            font-style: normal;
+            font-display: swap;
+        }
+
+        :root {
+            --verde-claro: #cbff31;
+            --verde-medio: #8ad45d;
+            --negro: #000000;
+            --blanco: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--negro);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+            padding: 20px;
+            overflow: hidden;
+            background: radial-gradient(circle at center, var(--verde-claro), var(--verde-medio), var(--negro));
+            background-size: 150% 150%;
+            animation: radialPulseWithBlack 10s ease-in-out infinite;
+        }
+
+        @keyframes radialPulseWithBlack {
+            0% { background-size: 100% 100%; }
+            50% { background-size: 180% 180%; }
+            100% { background-size: 100% 100%; }
+        }
+
+        .main-wrapper {
+            width: 100%;
+            max-width: 400px;
+            z-index: 1;
+        }
+
+        /* AJUSTE DEL LOGOTIPO BASADO EN LA IMAGEN */
+        .symbol-container {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'TT Interphases Mono Local', 'Space Mono', monospace;
+            font-weight: 700;
+            color: var(--negro);
+            /* Reducimos el margen entre el logo y el nombre */
+            margin-bottom: -0.5rem; 
+        }
+
+        .char-slash {
+            font-size: 5.0rem;
+            line-height: 1;
+            transform: translateX(10px); /* Los acercamos moviendo la barra a la derecha */
+        }
+
+        .char-greater {
+            font-size: 6.5rem; /* Ajuste sutil para que parezcan del mismo alto visual */
+            line-height: 1;
+            transform: translateX(-10px); /* Los acercamos moviendo el > a la izquierda */
+        }
+
+        .brand-name {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 400; 
+            font-size: 1.8rem;
+            color: var(--negro);
+            margin-bottom: 3.5rem;
+            letter-spacing: -0.5px;
+            position: relative;
+        }
+
+        .btn-pill {
+            display: block;
+            background: transparent;
+            border: 2px solid var(--negro);
+            color: var(--negro);
+            text-decoration: none;
+            padding: 1.2rem 2rem;
+            margin-bottom: 1.2rem;
+            border-radius: 100px;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .btn-pill:hover {
+            background: var(--negro);
+            color: var(--verde-claro);
+            transform: scale(1.03);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        footer {
+            margin-top: 4rem;
+            font-size: 0.7rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--negro);
+            opacity: 0.7;
+        }
+
+        @media (max-width: 350px) {
+            .char-slash { font-size: 4.2rem; }
+            .char-greater { font-size: 4.5rem; }
+            .brand-name { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <div class="symbol-container">
+            <span class="char-slash">/</span>
+            <span class="char-greater">></span>
+        </div>
+        
+        <div class="brand-name">quelle.dev</div>
+
+        <a href="https://www.linkedin.com/in/rafael-medina-quelle/" class="btn-pill" target="_blank">LinkedIn</a>
+        <a href="https://github.com/rafakata" class="btn-pill" target="_blank">GitHub</a>
+        <a href="CV%20Rafael%20Medina%20Quelle%202026%20MARZO.pdf" class="btn-pill" target="_blank">Currículum Vitae</a>
+
+        <footer>
+            Málaga • 2026
+        </footer>
+    </div>
+
+</body>
+</html>
